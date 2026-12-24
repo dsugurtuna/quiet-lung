@@ -1,0 +1,87 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Please also cite the data. See DATA_SOURCES.md."
+type: software
+title: "The Quiet Part of the Lung: people with patchy healthy looking lung did worse, in Covid and in cancer"
+authors:
+  - family-names: Tuna
+    given-names: Ugur
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/dsugurtuna/quiet-lung"
+abstract: >-
+  One number for how uneven the healthy looking part of the lung is on a chest
+  CT scan. The number was fixed on other people first and never changed. A
+  higher score went with a breathing machine or death in Covid (France 518
+  people, New York 175) and with earlier death in lung cancer (Netherlands 418
+  people, United States 368) and in a US group with many kinds of cancer (313
+  people). The effect is real but small. It does not predict one person's
+  future. The repo also holds a reader that tells the depth of a breath from the
+  shape of the heart, a measure of the heartbeat in the lung on a plain CT, and
+  every exam that failed.
+keywords:
+  - chest CT
+  - lung texture
+  - Covid-19
+  - lung cancer
+  - cancer
+  - survival
+  - breath-hold
+  - regression to the mean
+  - quantitative imaging
+references:
+  - type: data
+    title: "STOIC2021 Training"
+    authors:
+      - name: "STOIC project"
+    url: "https://registry.opendata.aws/stoic2021-training"
+  - type: data
+    title: "Stony Brook University COVID-19 Positive Cases"
+    authors:
+      - family-names: Saltz
+        given-names: Joel
+    doi: 10.7937/TCIA.BBAG-2923
+  - type: data
+    title: "Data From NSCLC-Radiomics"
+    authors:
+      - family-names: Aerts
+        given-names: Hugo J. W. L.
+    doi: 10.7937/K9/TCIA.2015.PF0M9REI
+  - type: data
+    title: "Data for NSCLC Radiogenomics"
+    authors:
+      - family-names: Bakr
+        given-names: Shaimaa
+    doi: 10.7937/K9/TCIA.2017.7hs46erv
+  - type: data
+    title: "Data from the ACRIN 6668 Trial NSCLC-FDG-PET"
+    authors:
+      - family-names: Kinahan
+        given-names: Paul
+    doi: 10.7937/tcia.2019.30ilqfcl
+  - type: data
+    title: "The Cancer Genome Atlas, 14 collections with chest CT"
+    authors:
+      - name: "The Cancer Genome Atlas Research Network"
+    url: "https://www.cancer.gov/tcga"
+  - type: data
+    title: "Clinical Proteomic Tumor Analysis Consortium, 5 collections with chest CT"
+    authors:
+      - name: "National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC)"
+    url: "https://proteomics.cancer.gov/programs/cptac"
+  - type: data
+    title: "Data from the National Lung Screening Trial (NLST)"
+    authors:
+      - name: "National Lung Screening Trial Research Team"
+    doi: 10.7937/TCIA.HMQ8-J677
+  - type: data
+    title: "TotalSegmentator segmentations and radiomics features for NCI Imaging Data Commons CT images"
+    authors:
+      - family-names: Thiriveedhi
+        given-names: Vamsi Krishna
+      - family-names: Krishnaswamy
+        given-names: Deepa
+      - family-names: Clunie
+        given-names: David
+      - family-names: Fedorov
+        given-names: Andrey
+    doi: 10.5281/zenodo.8347011

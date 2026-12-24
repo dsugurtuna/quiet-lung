@@ -1,0 +1,16 @@
+# Pinned to the versions this work was run and checked with (Python 3.13).
+matplotlib==3.11.2
+numpy==2.5.3
+opencv-python-headless==5.1.0.95
+pandas==3.0.5
+pydicom==3.0.2
+pytest==9.1.1
+scikit-image==0.26.0
+scikit-learn==1.10.0
+scipy==1.18.1
+SimpleITK==2.6.0
+statsmodels==0.15.0
+
+# Only for breath/fetch_shapes.py and breath/make_table.py.
+pyarrow==27.0.0
+s5cmd==0.3.3

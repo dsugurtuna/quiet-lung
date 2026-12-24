@@ -1,0 +1,29 @@
+# Virtual environments and tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials and caches
+.env
+*.pem
+*.key
+.huggingface/
+.cache/
+
+# Scans and masks never belong in this repo
+*.dcm
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+
+# Transient scratch files
+tmp_dicom/
+*.log
+*.part
