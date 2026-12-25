@@ -135,6 +135,8 @@ The organs around the lung change shape when you breathe.
 
 The last row matters if you want to use the tool. When there is fluid around the lung, the heart gets fooled.
 
+The front page shows the open version in [`breath/`](../breath). It learned from 3,132 people and was tested on 2,088 others. The locked exam came first, with 2,911 and 1,785 people. Both give 66%.
+
 ## Is the loss real?
 
 This is where I wanted to go: take the breath out and see the real loss.
