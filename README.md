@@ -8,7 +8,7 @@ A lung CT report talks about the sick part. I measured the rest, the part that l
 
 ![Two pairs of lungs that look the same. In one pair the healthy tissue is even, in the other it is patchy](figures/two_lungs.png)
 
-[One page version](https://huggingface.co/spaces/dsugurtuna/quiet-lung) | [Tables](https://huggingface.co/datasets/dsugurtuna/quiet-lung) | [Paper, draft](paper/paper.pdf) | [Every exam, the failed ones too](rules/README.md)
+[One page version](https://huggingface.co/spaces/dsugurtuna/quiet-lung) | [Tables](https://huggingface.co/datasets/dsugurtuna/quiet-lung) | [Paper, not reviewed yet](paper/paper.pdf) | [Every exam, the failed ones too](rules/README.md)
 
 ## The measure
 
@@ -40,7 +40,7 @@ An even lung scores about 11 HU and a patchy lung about 17 HU. HU is the brightn
 Then I tried to break it:
 
 - **It is not the tumour.** In lung cancer I measured only the lung without the tumour. It held: 1.27 times (1.14 to 1.42).
-- **It is not only emphysema.** With emphysema held equal: 1.40 times (1.25 to 1.58) in the four cancer groups.
+- **It is not only emphysema.** With emphysema held equal: 1.40 times (1.25 to 1.58) in the four cancer groups. In the two US lung cancer groups it fell from 1.42 to 1.31 times (1.05 to 1.63), so a part of the signal there can be emphysema.
 - **It is not only the scanner.** The US exams held scanner noise and the step between slices equal from the start. Later I held them equal in the other three groups too. It stayed: 1.89 times in France, 2.95 times in New York and 1.26 times in the Netherlands (z 3.8, 3.3 and 2.8). In US lung cancer I also compared only people from the same scanner model: 1.29 to 1.48 times (z 2.5 to 3.4), depending on how I rank them.
 - **One check nearly broke it.** In US lung cancer I held emphysema and 14 more measures of the body and the scan equal, all at once, such as muscle, fat and contrast. It fell to 1.27 times and z 1.9.
 - **It is not only lung cancer.** 250 people in the mixed group had another cancer: 1.55 times (1.16 to 2.06). But ovary and kidney carry most of that. In the other 128 people I saw almost nothing: 1.09 times (0.68 to 1.76).
