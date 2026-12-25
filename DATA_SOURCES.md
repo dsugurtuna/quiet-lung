@@ -17,7 +17,7 @@ The MIT licence in [LICENSE](LICENSE) covers the code and the text. It does not 
 | Clinical Proteomic Tumor Analysis Consortium (CPTAC), 5 collections | Mixed cancers in the US, 43 people | [list below](#the-mixed-cancers) | CC BY 4.0 |
 | National Lung Screening Trial (NLST) | The shake, the pulse and the breath | [doi.org/10.7937/TCIA.HMQ8-J677](https://doi.org/10.7937/TCIA.HMQ8-J677) | CC BY 4.0 |
 | TotalSegmentator tables made from NLST | Organ shapes for the breath | [doi.org/10.5281/zenodo.8347011](https://doi.org/10.5281/zenodo.8347011) | CC BY 4.0 |
-| CT-RATE | Istanbul. Only summary numbers are here | [huggingface.co/datasets/ibrahimhamamci/CT-RATE](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) | Research only |
+| CT-RATE | Istanbul. Only summary numbers are here | [huggingface.co/datasets/ibrahimhamamci/CT-RATE](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) | CC BY-NC-SA 4.0. Non-commercial research only, access on request |
 | OSIC Pulmonary Fibrosis Progression | Fibrosis scans. Only summary numbers are here | [kaggle.com/c/osic-pulmonary-fibrosis-progression](https://www.kaggle.com/c/osic-pulmonary-fibrosis-progression) | Competition rules |
 
 Most of the American and Dutch scans came through the [NCI Imaging Data Commons](https://portal.imaging.datacommons.cancer.gov/). The licences of the mixed cancers are the ones it gives for each scan.
