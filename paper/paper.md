@@ -2,7 +2,7 @@
 
 **Ugur Tuna**, Cambridge, United Kingdom
 
-December 2026. This is a draft. Nobody has reviewed it yet. It is research and not a tool for patient care.
+December 2026. This is a preprint. Nobody has reviewed it yet. It is research and not a tool for patient care.
 
 ## Summary
 
